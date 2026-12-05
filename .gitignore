@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# project
+data/raw_pdfs/*.pdf
+data/processed/
+indexes/*
+!indexes/.gitkeep
+*.faiss
+.env
