@@ -47,6 +47,8 @@ class Source(TypedDict):
     n: int
     doc_id: str
     page: int
+    start: int
+    end: int
     text: str
 
 
@@ -85,6 +87,8 @@ def answer(
     conv: Conversation | None = None,
     k: int = 5,
     rewrite: bool = True,
+    model: str | None = None,
+    provider: str = "gemini",
 ) -> dict:
     if not question.strip():
         raise ValueError("question must not be empty")
@@ -99,9 +103,11 @@ def answer(
         rewritten = generate(
             REWRITE_PROMPT.format(history=history, question=question),
             temperature=0.0,
+            model=model,
+            provider=provider,
         ).strip().strip('"')
         if not rewritten:
-            raise RuntimeError("Gemini returned an empty rewritten query")
+            raise RuntimeError(f"{provider} returned an empty rewritten query")
         previous_answer = CITE.sub("", _answer_excerpt(conv.turns[-1][1])).strip()
         query = f"{rewritten} {previous_answer}".strip()
     timings["rewrite_ms"] = (time.perf_counter() - started) * 1e3
@@ -116,6 +122,8 @@ def answer(
             "n": number,
             "doc_id": chunk.doc_id,
             "page": chunk.page,
+            "start": chunk.start,
+            "end": chunk.end,
             "text": chunk.text,
         }
         for number, (chunk, _) in enumerate(hits, 1)
@@ -129,6 +137,8 @@ def answer(
     text = generate(
         ANSWER_PROMPT.format(sources=source_block, question=query),
         temperature=0.0,
+        model=model,
+        provider=provider,
     ).strip()
     timings["generate_ms"] = (time.perf_counter() - generation_started) * 1e3
     timings["total_ms"] = sum(timings.values())

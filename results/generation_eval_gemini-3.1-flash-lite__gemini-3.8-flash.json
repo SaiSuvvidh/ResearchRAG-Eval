@@ -1,0 +1,170 @@
+{
+  "status": "partial",
+  "n_questions": 58,
+  "n_completed": 1,
+  "n_failed": 2,
+  "n_remaining": 55,
+  "missing_ids": [
+    "contriever:p12:2101",
+    "retro:p4:2180",
+    "self_rag:p2:2190",
+    "colbert:p4:1924",
+    "raft:p7:1104",
+    "self_rag:p4:1395",
+    "graphrag:p10:2625",
+    "contriever:p10:1780",
+    "beir:p19:0",
+    "graphrag:p6:697",
+    "rag_lewis:p18:0",
+    "raft:p8:1702",
+    "contriever:p11:1409",
+    "beir:p18:2201",
+    "beir:p5:1645",
+    "contriever:p6:0",
+    "retro:p5:2450",
+    "rag_lewis:p19:1125",
+    "rag_lewis:p6:718",
+    "lost_in_middle:p7:2060",
+    "contriever:p5:526",
+    "self_rag:p8:2514",
+    "lost_in_middle:p4:3244",
+    "sbert:p7:3028",
+    "graphrag:p3:1762",
+    "minilm:p7:4198",
+    "contriever:p13:789",
+    "realm:p8:3160",
+    "raft:p9:0",
+    "bert_rerank:p2:1153",
+    "bge_cpack:p2:603",
+    "realm:p5:3381",
+    "rag_survey:p15:3063",
+    "retro:p30:1286",
+    "rag_survey:p4:1727",
+    "fid:p2:3383",
+    "bge_cpack:p4:508",
+    "retro:p6:1659",
+    "retro:p2:1625",
+    "rag_lewis:p17:1746",
+    "beir:p4:2322",
+    "rag_lewis:p3:2586",
+    "beir:p9:590",
+    "beir:p3:2339",
+    "rag_lewis:p8:1624",
+    "lost_in_middle:p16:0",
+    "self_rag:p27:0",
+    "self_rag:p1:1075",
+    "graphrag:p25:0",
+    "graphrag:p12:1381",
+    "raft:p3:1660",
+    "graphrag:p11:3025",
+    "contriever:p17:1131",
+    "raft:p10:0",
+    "colbert:p8:556",
+    "graphrag:p26:0",
+    "sbert:p1:0"
+  ],
+  "generator_model": "gemini-3.1-flash-lite",
+  "judge_model": "gemini-3.8-flash",
+  "retrieval": {
+    "chunker": "recursive",
+    "retriever": "hybrid",
+    "reranker": true,
+    "k": 5,
+    "relevance_rule": "same doc and page; retrieved chunk overlaps at least 50% of evidence span"
+  },
+  "nli": {
+    "model": "cross-encoder/nli-deberta-v3-base",
+    "threshold": 0.5
+  },
+  "metrics": {
+    "evidence_in_context_rate": {
+      "n": 1,
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "citation_rate": {
+      "n": 1,
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "citation_accuracy": {
+      "n": 1,
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "grounded_rate": {
+      "n": 1,
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "judge_faithfulness": {
+      "n": 1,
+      "mean": 5.0,
+      "ci95": [
+        5.0,
+        5.0
+      ]
+    },
+    "judge_answer_relevance": {
+      "n": 1,
+      "mean": 5.0,
+      "ci95": [
+        5.0,
+        5.0
+      ]
+    },
+    "judge_groundedness": {
+      "n": 1,
+      "mean": 5.0,
+      "ci95": [
+        5.0,
+        5.0
+      ]
+    },
+    "answer_latency_ms": {
+      "n": 1,
+      "mean": 8568.587199995818,
+      "ci95": [
+        8568.587199995818,
+        8568.587199995818
+      ]
+    },
+    "verification_latency_ms": {
+      "n": 1,
+      "mean": 6831.903899997997,
+      "ci95": [
+        6831.903899997997,
+        6831.903899997997
+      ]
+    }
+  },
+  "interpretation_notes": [
+    "Partial run only; do not treat its metrics as final estimates for the full gold set.",
+    "All observed judge metrics are at the 5/5 ceiling; interpret them as saturated and uncalibrated."
+  ],
+  "failures": [
+    {
+      "id": "contriever:p12:2101",
+      "error_type": "RemoteDisconnected",
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "retro:p4:2180",
+      "error_type": "RuntimeError",
+      "error": "Gemini HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
+    }
+  ],
+  "runs_path": "results\\generation_eval_gemini-3.1-flash-lite__gemini-3.8-flash_runs.jsonl"
+}

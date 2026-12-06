@@ -7,9 +7,11 @@ import time
 import numpy as np
 
 from rag.generation.answer import CITE, NO_ANSWER
+from rag.chunking.chunkers import _sentence_spans
 
 NLI_MODEL = "cross-encoder/nli-deberta-v3-base"
 THRESH = 0.5
+WINDOW_SENTENCES = 2
 _model_instance = None
 _entailment_index = None
 SENT = re.compile(r".+?[.!?](?:\s*\[\d+(?:\s*,\s*\d+)*\])*(?=\s|$)", re.S)
@@ -72,6 +74,42 @@ def entail_probs(pairs: list[tuple[str, str]]) -> list[float]:
     return [float(probability) for probability in predictions[:, entailment_index]]
 
 
+def _premise_windows(text: str, source_number: int) -> list[dict]:
+    spans = _sentence_spans(text)
+    if not spans:
+        return []
+    windows = []
+    for start_index in range(max(1, len(spans) - WINDOW_SENTENCES + 1)):
+        end_index = min(start_index + WINDOW_SENTENCES - 1, len(spans) - 1)
+        start, end = spans[start_index][0], spans[end_index][1]
+        premise = text[start:end].strip()
+        if premise:
+            leading = len(text[start:end]) - len(text[start:end].lstrip())
+            actual_start = start + leading
+            windows.append(
+                {
+                    "source_numbers": [source_number],
+                    "start": actual_start,
+                    "end": actual_start + len(premise),
+                    "text": premise,
+                    "whole_source": premise == text.strip(),
+                }
+            )
+    whole_source = text.strip()
+    if whole_source and not any(window["text"] == whole_source for window in windows):
+        start = text.index(whole_source)
+        windows.append(
+            {
+                "source_numbers": [source_number],
+                "start": start,
+                "end": start + len(whole_source),
+                "text": whole_source,
+                "whole_source": True,
+            }
+        )
+    return windows
+
+
 def verify(result: dict) -> dict:
     """Check whether each cited answer sentence is entailed by its source text."""
     started = time.perf_counter()
@@ -87,17 +125,33 @@ def verify(result: dict) -> dict:
             "valid_cited": valid,
             "entail_prob": None,
             "supported": False,
+            "best_evidence": None,
         }
         if valid:
-            premises = [sources[number] for number in valid]
-            if len(premises) > 1:
-                premises.append("\n".join(premises))
-            probabilities = entail_probs(
-                [(premise, sentence) for premise in premises]
-            )
-            probability = max(probabilities)
-            row["entail_prob"] = probability
-            row["supported"] = probability >= THRESH
+            candidates = [
+                window
+                for number in valid
+                for window in _premise_windows(sources[number], number)
+            ]
+            if len(valid) > 1:
+                combined = "\n".join(sources[number] for number in valid)
+                candidates.extend(
+                    {
+                        **window,
+                        "source_numbers": valid,
+                        "combined": True,
+                    }
+                    for window in _premise_windows(combined, valid[0])
+                )
+            if candidates:
+                probabilities = entail_probs(
+                    [(candidate["text"], sentence) for candidate in candidates]
+                )
+                best_index = int(np.argmax(probabilities))
+                probability = probabilities[best_index]
+                row["entail_prob"] = probability
+                row["supported"] = probability >= THRESH
+                row["best_evidence"] = candidates[best_index]
         rows.append(row)
 
     n_sentences = len(rows)

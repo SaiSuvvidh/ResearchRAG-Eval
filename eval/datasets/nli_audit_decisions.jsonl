@@ -1,0 +1,33 @@
+{"id": "nli-01", "human_label": "entailed", "nli_supported": true, "sample_type": "system_citation"}
+{"id": "nli-02", "human_label": "not_entailed", "nli_supported": false, "sample_type": "mismatched_source_control"}
+{"id": "nli-03", "human_label": "not_entailed", "nli_supported": false, "sample_type": "mismatched_source_control"}
+{"id": "nli-04", "human_label": "not_entailed", "nli_supported": true, "sample_type": "system_citation"}
+{"id": "nli-05", "human_label": "entailed", "nli_supported": false, "sample_type": "mismatched_source_control"}
+{"id": "nli-06", "human_label": "not_entailed", "nli_supported": true, "sample_type": "system_citation"}
+{"id": "nli-07", "human_label": "not_entailed", "nli_supported": true, "sample_type": "system_citation"}
+{"id": "nli-08", "human_label": "not_entailed", "nli_supported": false, "sample_type": "system_citation"}
+{"id": "nli-09", "human_label": "entailed", "nli_supported": false, "sample_type": "mismatched_source_control"}
+{"id": "nli-10", "human_label": "not_entailed", "nli_supported": false, "sample_type": "mismatched_source_control"}
+{"id": "nli-11", "human_label": "not_entailed", "nli_supported": true, "sample_type": "system_citation"}
+{"id": "nli-12", "human_label": "entailed", "nli_supported": false, "sample_type": "mismatched_source_control"}
+{"id": "nli-13", "human_label": "not_entailed", "nli_supported": false, "sample_type": "mismatched_source_control"}
+{"id": "nli-14", "human_label": "not_entailed", "nli_supported": false, "sample_type": "mismatched_source_control"}
+{"id": "nli-15", "human_label": "not_entailed", "nli_supported": false, "sample_type": "system_citation"}
+{"id": "nli-16", "human_label": "entailed", "nli_supported": false, "sample_type": "mismatched_source_control"}
+{"id": "nli-17", "human_label": "not_entailed", "nli_supported": false, "sample_type": "system_citation"}
+{"id": "nli-18", "human_label": "not_entailed", "nli_supported": false, "sample_type": "system_citation"}
+{"id": "nli-19", "human_label": "entailed", "nli_supported": true, "sample_type": "system_citation"}
+{"id": "nli-20", "human_label": "not_entailed", "nli_supported": false, "sample_type": "mismatched_source_control"}
+{"id": "nli-04", "human_label": "entailed", "nli_supported": true, "sample_type": "system_citation", "correction": true}
+{"id": "nli-05", "human_label": "not_entailed", "nli_supported": false, "sample_type": "mismatched_source_control", "correction": true}
+{"id": "nli-06", "human_label": "entailed", "nli_supported": true, "sample_type": "system_citation", "correction": true}
+{"id": "nli-07", "human_label": "entailed", "nli_supported": true, "sample_type": "system_citation", "correction": true}
+{"id": "nli-08", "human_label": "entailed", "nli_supported": true, "sample_type": "system_citation", "correction": true}
+{"id": "nli-09", "human_label": "not_entailed", "nli_supported": false, "sample_type": "mismatched_source_control", "correction": true}
+{"id": "nli-11", "human_label": "entailed", "nli_supported": true, "sample_type": "system_citation", "correction": true}
+{"id": "nli-12", "human_label": "not_entailed", "nli_supported": false, "sample_type": "mismatched_source_control", "correction": true}
+{"id": "nli-15", "human_label": "entailed", "nli_supported": false, "sample_type": "system_citation", "correction": true}
+{"id": "nli-16", "human_label": "not_entailed", "nli_supported": false, "sample_type": "mismatched_source_control", "correction": true}
+{"id": "nli-17", "human_label": "entailed", "nli_supported": false, "sample_type": "system_citation", "correction": true}
+{"id": "nli-18", "human_label": "entailed", "nli_supported": false, "sample_type": "system_citation", "correction": true}
+{"id": "nli-08", "human_label": "entailed", "nli_supported": false, "sample_type": "system_citation", "correction": true}

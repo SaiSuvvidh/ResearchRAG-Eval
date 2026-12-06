@@ -1,0 +1,151 @@
+{
+  "status": "partial",
+  "n_questions": 58,
+  "n_completed": 15,
+  "n_failed": 1,
+  "n_remaining": 42,
+  "missing_ids": [
+    "beir:p5:1645",
+    "contriever:p6:0",
+    "retro:p5:2450",
+    "rag_lewis:p19:1125",
+    "rag_lewis:p6:718",
+    "lost_in_middle:p7:2060",
+    "contriever:p5:526",
+    "self_rag:p8:2514",
+    "lost_in_middle:p4:3244",
+    "sbert:p7:3028",
+    "graphrag:p3:1762",
+    "minilm:p7:4198",
+    "contriever:p13:789",
+    "realm:p8:3160",
+    "raft:p9:0",
+    "bert_rerank:p2:1153",
+    "bge_cpack:p2:603",
+    "realm:p5:3381",
+    "rag_survey:p15:3063",
+    "retro:p30:1286",
+    "rag_survey:p4:1727",
+    "fid:p2:3383",
+    "bge_cpack:p4:508",
+    "retro:p6:1659",
+    "retro:p2:1625",
+    "rag_lewis:p17:1746",
+    "beir:p4:2322",
+    "rag_lewis:p3:2586",
+    "beir:p9:590",
+    "beir:p3:2339",
+    "rag_lewis:p8:1624",
+    "lost_in_middle:p16:0",
+    "self_rag:p27:0",
+    "self_rag:p1:1075",
+    "graphrag:p25:0",
+    "graphrag:p12:1381",
+    "raft:p3:1660",
+    "graphrag:p11:3025",
+    "contriever:p17:1131",
+    "raft:p10:0",
+    "colbert:p8:556",
+    "graphrag:p26:0",
+    "sbert:p1:0"
+  ],
+  "generator_model": "gemini-2.5-flash",
+  "judge_model": "gemini-3.5-flash",
+  "retrieval": {
+    "chunker": "recursive",
+    "retriever": "hybrid",
+    "reranker": true,
+    "k": 5,
+    "relevance_rule": "same doc and page; retrieved chunk overlaps at least 50% of evidence span"
+  },
+  "nli": {
+    "model": "cross-encoder/nli-deberta-v3-base",
+    "threshold": 0.5
+  },
+  "metrics": {
+    "evidence_in_context_rate": {
+      "n": 15,
+      "mean": 0.9333333333333333,
+      "ci95": [
+        0.8,
+        1.0
+      ]
+    },
+    "citation_rate": {
+      "n": 15,
+      "mean": 0.9666666666666667,
+      "ci95": [
+        0.9,
+        1.0
+      ]
+    },
+    "citation_accuracy": {
+      "n": 15,
+      "mean": 0.8444444444444444,
+      "ci95": [
+        0.6444444444444445,
+        1.0
+      ]
+    },
+    "grounded_rate": {
+      "n": 15,
+      "mean": 0.8111111111111111,
+      "ci95": [
+        0.6222222222222221,
+        0.9666666666666667
+      ]
+    },
+    "judge_faithfulness": {
+      "n": 15,
+      "mean": 5.0,
+      "ci95": [
+        5.0,
+        5.0
+      ]
+    },
+    "judge_answer_relevance": {
+      "n": 15,
+      "mean": 5.0,
+      "ci95": [
+        5.0,
+        5.0
+      ]
+    },
+    "judge_groundedness": {
+      "n": 15,
+      "mean": 5.0,
+      "ci95": [
+        5.0,
+        5.0
+      ]
+    },
+    "answer_latency_ms": {
+      "n": 15,
+      "mean": 2431.7139133330784,
+      "ci95": [
+        2062.6956141674846,
+        2999.7422526664136
+      ]
+    },
+    "verification_latency_ms": {
+      "n": 15,
+      "mean": 6213.340313332446,
+      "ci95": [
+        3472.688873498555,
+        9593.266784832264
+      ]
+    }
+  },
+  "interpretation_notes": [
+    "Partial run only; do not treat its metrics as final estimates for the full gold set.",
+    "All observed judge metrics are at the 5/5 ceiling; interpret them as saturated and uncalibrated."
+  ],
+  "failures": [
+    {
+      "id": "beir:p5:1645",
+      "error_type": "RuntimeError",
+      "error": "Gemini HTTP 429: quota exceeded; interrupted to preserve remaining quota."
+    }
+  ],
+  "runs_path": "results\\generation_eval_runs.jsonl"
+}

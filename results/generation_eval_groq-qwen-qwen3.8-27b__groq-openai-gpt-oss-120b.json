@@ -1,0 +1,103 @@
+{
+  "status": "complete",
+  "n_questions": 58,
+  "n_completed": 58,
+  "n_failed": 0,
+  "n_remaining": 0,
+  "missing_ids": [],
+  "generator_provider": "groq",
+  "generator_model": "qwen/qwen3.8-27b",
+  "judge_provider": "groq",
+  "judge_model": "openai/gpt-oss-120b",
+  "retrieval": {
+    "chunker": "recursive",
+    "retriever": "hybrid",
+    "reranker": true,
+    "k": 5,
+    "relevance_rule": "same doc and page; retrieved chunk overlaps at least 50% of evidence span"
+  },
+  "nli": {
+    "model": "cross-encoder/nli-deberta-v3-base",
+    "threshold": 0.5
+  },
+  "metrics": {
+    "evidence_in_context_rate": {
+      "n": 58,
+      "mean": 0.896551724137931,
+      "ci95": [
+        0.8103448275862069,
+        0.9655172413793104
+      ]
+    },
+    "citation_rate": {
+      "n": 57,
+      "mean": 0.9832915622389305,
+      "ci95": [
+        0.9615705931495405,
+        1.0
+      ]
+    },
+    "citation_accuracy": {
+      "n": 57,
+      "mean": 0.7935672514619881,
+      "ci95": [
+        0.7114035087719298,
+        0.8675438596491228
+      ]
+    },
+    "grounded_rate": {
+      "n": 57,
+      "mean": 0.777861319966583,
+      "ci95": [
+        0.6965747702589808,
+        0.8521324143692564
+      ]
+    },
+    "judge_faithfulness": {
+      "n": 57,
+      "mean": 5.0,
+      "ci95": [
+        5.0,
+        5.0
+      ]
+    },
+    "judge_answer_relevance": {
+      "n": 57,
+      "mean": 4.9298245614035086,
+      "ci95": [
+        4.807017543859649,
+        5.0
+      ]
+    },
+    "judge_groundedness": {
+      "n": 57,
+      "mean": 5.0,
+      "ci95": [
+        5.0,
+        5.0
+      ]
+    },
+    "answer_latency_ms": {
+      "n": 58,
+      "mean": 1754.893729310299,
+      "ci95": [
+        1598.146887543119,
+        1950.0497078014475
+      ]
+    },
+    "verification_latency_ms": {
+      "n": 58,
+      "mean": 8618.72328275911,
+      "ci95": [
+        6985.766255775986,
+        10398.416573276465
+      ]
+    }
+  },
+  "interpretation_notes": [
+    "All observed faithfulness scores hit the 5/5 ceiling; this judge dimension is saturated and uncalibrated.",
+    "All observed groundedness scores hit the 5/5 ceiling; this judge dimension is saturated and uncalibrated."
+  ],
+  "failures": [],
+  "runs_path": "results\\generation_eval_groq-qwen-qwen3.8-27b__groq-openai-gpt-oss-120b_runs.jsonl"
+}
