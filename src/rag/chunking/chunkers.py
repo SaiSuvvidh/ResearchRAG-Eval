@@ -78,6 +78,7 @@ def recursive_spans(text: str, max_chars: int = 1000) -> list[tuple[int, int]]:
 
 
 _SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9\[(])")
+EMB_MODEL = "BAAI/bge-small-en-v1.5"
 _model = None
 
 
@@ -86,8 +87,12 @@ def _get_model():
     if _model is None:
         from sentence_transformers import SentenceTransformer
 
-        _model = SentenceTransformer("BAAI/bge-small-en-v1.5")
+        _model = SentenceTransformer(EMB_MODEL)
     return _model
+
+
+def get_embedding_model():
+    return _get_model()
 
 
 def _sentence_spans(text: str) -> list[tuple[int, int]]:
@@ -157,6 +162,8 @@ CHUNKERS = {
     "semantic": semantic_spans,
 }
 
+MIN_CHARS = 60
+
 
 def chunk_pages(pages: Iterable[Page], strategy: str, **kw) -> list[Chunk]:
     try:
@@ -168,7 +175,7 @@ def chunk_pages(pages: Iterable[Page], strategy: str, **kw) -> list[Chunk]:
     for page in pages:
         for i, (start, end) in enumerate(chunker(page.text, **kw)):
             chunk_text = page.text[start:end].strip()
-            if chunk_text:
+            if len(chunk_text) >= MIN_CHARS:
                 chunks.append(
                     Chunk(
                         f"{page.doc_id}:p{page.page}:{strategy}:{i}",
@@ -185,6 +192,8 @@ def chunk_pages(pages: Iterable[Page], strategy: str, **kw) -> list[Chunk]:
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
+    from rag.ingestion.pdf_loader import load_pdf
+
     pages = [
         page
         for pdf in sorted(Path("data/raw_pdfs").glob("*.pdf"))

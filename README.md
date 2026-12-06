@@ -26,6 +26,7 @@ python -m rag.ingestion.pdf_loader
 
 ## Limitations
 Chunks are page-bounded so citations retain exact PDF page numbers. Evidence that crosses a page break is therefore split between pages.
+Fixed word-window chunks can exceed the embedding model's 512-token input limit and are truncated when embedded. Chunk sizes also differ by strategy; index build output reports mean character length for each strategy, so an ablation result should not be attributed to strategy alone.
 
 ## Quickstart
 ```bash
