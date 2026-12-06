@@ -17,6 +17,13 @@ PDF -> extraction -> chunking (fixed / recursive / semantic) -> embeddings -> FA
 ## Results
 _Ablation tables coming soon._
 
+## Corpus
+Download the seed papers and verify PDF text extraction:
+```bash
+python scripts/download_papers.py
+python -m rag.ingestion.pdf_loader
+```
+
 ## Quickstart
 ```bash
 pip install -e . && pip install -r requirements.txt
