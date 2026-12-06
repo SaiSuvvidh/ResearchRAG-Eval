@@ -24,6 +24,9 @@ python scripts/download_papers.py
 python -m rag.ingestion.pdf_loader
 ```
 
+## Limitations
+Chunks are page-bounded so citations retain exact PDF page numbers. Evidence that crosses a page break is therefore split between pages.
+
 ## Quickstart
 ```bash
 pip install -e . && pip install -r requirements.txt
