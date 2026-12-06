@@ -1,0 +1,91 @@
+{"id": "contriever:p12:2101", "decision": "keep", "question": "What is the training data composition in the 50/50% strategy used to combine Wikipedia and CCNet sources?"}
+{"id": "raft:p6:566", "decision": "keep", "question": "What is the primary utility of Domain-Specific Finetuning with 0-shot prompting (DSF) in domain-specific question answering tasks?"}
+{"id": "retro:p4:2180", "decision": "keep", "question": "In the RETRO language model, which approximatenearestneighbor library is used to query its massive training database?", "edited": true}
+{"id": "self_rag:p2:2190", "decision": "keep", "question": "How are reflection tokens incorporated into the original corpus during the training of the SELF-RAG language model?"}
+{"id": "colbert:p4:1924", "decision": "keep", "question": "In ColBERT what effects does query encoding efficiency have on vector similarity document storage and query execution time", "edited": true}
+{"id": "raft:p7:1104", "decision": "keep", "question": "In the RAFT benchmark example for HotPot QA, who is identified as the screenwriter for the movie 'Evolution' that stars Téa Leoni and Nicolas Cage?"}
+{"id": "self_rag:p4:1395", "decision": "keep", "question": "How does the SELF-RAG framework determine whether to fetch external information during generation?"}
+{"id": "graphrag:p10:2625", "decision": "keep", "question": "How do community summaries compare to source texts regarding answer comprehensiveness and diversity within the GraphRAG framework?"}
+{"id": "contriever:p10:1780", "decision": "keep", "question": "For Contriever in the Mr TyDi evaluation which baselines are reported", "edited": true}
+{"id": "beir:p19:0", "decision": "keep", "question": "What is the primary objective of the ArguAna Counterargs Corpus?"}
+{"id": "graphrag:p6:697", "decision": "keep", "question": "How does GraphRAG construct community summaries for different hierarchy levels?"}
+{"id": "rag_lewis:p18:0", "decision": "keep", "question": "In the original RAG model training on Natural Questions and WebQuestions how were multiple answer annotations used", "edited": true}
+{"id": "raft:p8:1702", "decision": "keep", "question": "In RAFT what effect can training only on golden documents have on the model ability to ignore irrelevant information", "edited": true}
+{"id": "contriever:p11:1409", "decision": "keep", "question": "How does multilingual contrastive pre-training affect the performance of mContriever when fine-tuned on MS MARCO?"}
+{"id": "lost_in_middle:p18:0", "decision": "drop", "question": "What was the multi-document question answering performance of GPT-3.5-Turbo when the relevant document was positioned at index 0 given 10 total retrieved documents?"}
+{"id": "beir:p18:2201", "decision": "keep", "question": "In BEIR how many passages were retained in corpus T and how many test queries were kept", "edited": true}
+{"id": "rag_lewis:p1:0", "decision": "drop", "question": "Where do large pre-trained language models store factual knowledge?"}
+{"id": "beir:p5:1645", "decision": "keep", "question": "What is the primary motivation for BEIR to convert existing datasets into a universal data format?"}
+{"id": "contriever:p6:0", "decision": "keep", "question": "How does storing representations from previous batches in a queue affect gradient backpropagation when used as negative examples?"}
+{"id": "retro:p5:2450", "decision": "keep", "question": "In RETRO how is cross attention computed over the encoded retrieval sets time and neighbor dimensions", "edited": true}
+{"id": "rag_lewis:p19:1125", "decision": "keep", "question": "In the original RAG experiments on story generation what factors may cause the retriever to collapse", "edited": true}
+{"id": "query_rewrite_rag:p4:3042", "decision": "drop", "question": "In the reinforcement learning setup for the rewriter Gθ, what does the reward function R evaluate?"}
+{"id": "rag_lewis:p6:718", "decision": "keep", "question": "What percentage accuracy does the Retrieval-Augmented Generation model achieve on Natural Questions when the correct answer is absent from all retrieved documents?"}
+{"id": "lost_in_middle:p7:2060", "decision": "keep", "question": "How does the performance of Flan-UL2 and Flan-T5-XXL change when relevant information is positioned in the middle of inputs longer than 2048 tokens?"}
+{"id": "contriever:p5:526", "decision": "keep", "question": "What function does the span serve in the original implementation of the Inverse Cloze Task by Lee et al. (2019)?"}
+{"id": "self_rag:p8:2514", "decision": "keep", "question": "In SELF RAG comparison with retrieval augmented instruction tuned baselines what limitation appeared on tasks that require more than copying retrieved text", "edited": true}
+{"id": "lost_in_middle:p4:3244", "decision": "keep", "question": "How does LongChat-13B (16K) extend its context window compared to the original LLaMA-13B model?"}
+{"id": "sbert:p7:3028", "decision": "keep", "question": "What performance does the SBERT model achieve on the STS benchmark when trained with the regression objective function using the configuration of (u, v, |u - v|) features?"}
+{"id": "graphrag:p3:1762", "decision": "keep", "question": "What is the primary distinction between GraphRAG and prior knowledge graph-based retrieval techniques that utilize LLM-based agents?"}
+{"id": "minilm:p7:4198", "decision": "keep", "question": "What benchmarks were used to demonstrate that MiniLM performs competitively better than BERTBASE without requiring additional parameters?"}
+{"id": "contriever:p13:789", "decision": "keep", "question": "What core methodology is utilized in Contriever to explore the limits of learning dense text retrievers through contrastive pre-training?"}
+{"id": "realm:p8:3160", "decision": "keep", "question": "In the REALM framework, how frequently is the document index refreshed during model training?"}
+{"id": "raft:p9:0", "decision": "keep", "question": "In the evaluation of RAFT, what is the optimal number of training documents found for the Natural Questions dataset?"}
+{"id": "graphrag:p22:634", "decision": "drop", "question": "In the GraphRAG framework, what does the IMPACT severity rating represent in community reports?"}
+{"id": "bert_rerank:p2:1153", "decision": "keep", "question": "In the BERT passage reranking study how many relevant passages did each development query have on average", "edited": true}
+{"id": "bge_cpack:p2:603", "decision": "keep", "question": "In BGE C Pack which rich structure text pairs were extracted to diversify training data", "edited": true}
+{"id": "retro:p4:2180", "decision": "keep", "question": "In the RETRO language model, which approximate nearest neighbor library is used to query its massive training database?", "edited": true}
+{"id": "colbert:p4:1924", "decision": "keep", "question": "In ColBERT, what effects does query encoding efficiency have on vector similarity, document storage, and query execution time?", "edited": true}
+{"id": "contriever:p10:1780", "decision": "keep", "question": "For Contriever's Mr. TyDi evaluation, which baselines are reported?", "edited": true}
+{"id": "rag_lewis:p18:0", "decision": "keep", "question": "In the original RAG model's training on Natural Questions and WebQuestions, how were multiple answer annotations used?", "edited": true}
+{"id": "raft:p8:1702", "decision": "keep", "question": "In RAFT, what effect can training only on golden documents have on the model's ability to ignore irrelevant information?", "edited": true}
+{"id": "beir:p18:2201", "decision": "keep", "question": "In BEIR, how many passages were retained in corpus T and how many test queries were kept?", "edited": true}
+{"id": "retro:p5:2450", "decision": "keep", "question": "In RETRO, how is cross-attention computed over the encoded retrieval set's time and neighbor dimensions?", "edited": true}
+{"id": "rag_lewis:p19:1125", "decision": "keep", "question": "In the original RAG experiments on story generation, what factors may cause the retriever to collapse?", "edited": true}
+{"id": "self_rag:p8:2514", "decision": "keep", "question": "In SELF-RAG's comparison with retrieval-augmented instruction-tuned baselines, what limitation appeared on tasks requiring more than copying retrieved text?", "edited": true}
+{"id": "bert_rerank:p2:1153", "decision": "keep", "question": "In the BERT passage-reranking study, how many relevant passages did each development query have on average?", "edited": true}
+{"id": "bge_cpack:p2:603", "decision": "keep", "question": "In BGE C-Pack, which rich-structure text pairs were extracted to diversify training data?", "edited": true}
+{"id": "realm:p5:3381", "decision": "keep", "question": "In REALM how is the cold start problem addressed so the knowledge retriever can learn during training", "edited": true}
+{"id": "retro:p29:0", "decision": "drop", "question": "How is the probability distribution defined in the kNN-LM model implemented alongside the baseline and Retrofitting experiments?"}
+{"id": "rag_survey:p15:3063", "decision": "keep", "question": "What kind of applications is Weaviate’s Verba designed to support?"}
+{"id": "bert:p13:0", "decision": "drop", "question": "How does the architecture of ELMo differ from OpenAI GPT and BERT during pre-training?"}
+{"id": "retro:p30:1286", "decision": "keep", "question": "In RETRO what effects do relative encodings in cross attention have on the number of training steps and computational efficiency", "edited": true}
+{"id": "rag_survey:p4:1727", "decision": "keep", "question": "What are the primary techniques utilized within the post-retrieval process of Modular RAG?"}
+{"id": "fid:p2:3383", "decision": "keep", "question": "In the FiD paper cited passage retrieval approach which scores are used to scale retrieval and aggregate answers across documents", "edited": true}
+{"id": "bge_cpack:p4:508", "decision": "keep", "question": "What metric is utilized as the primary evaluation measure for the classification task within the C-MTEB benchmark?"}
+{"id": "retro:p6:1659", "decision": "keep", "question": "How are dependencies over prior neighbors propagated across chunks in Retro models?"}
+{"id": "retro:p2:1625", "decision": "keep", "question": "In the RETRO study what evaluation design is proposed to address test set leakage in retrieval enhanced language models", "edited": true}
+{"id": "rag_lewis:p17:1746", "decision": "keep", "question": "In the original RAG system how much CPU memory does the compressed Wikipedia document index require", "edited": true}
+{"id": "beir:p4:2322", "decision": "keep", "question": "How many datasets out of the total 19 included in the BEIR benchmark provide training data to indicate practical importance for zero-shot retrieval benchmarking?"}
+{"id": "rag_lewis:p3:2586", "decision": "keep", "question": "In the original RAG model which pretrained sequence to sequence model is used as the generator and how many parameters does it have", "edited": true}
+{"id": "beir:p9:590", "decision": "keep", "question": "How did the TREC-COVID dataset mitigate the impact of lexical bias in its annotation process?"}
+{"id": "bert:p5:3296", "decision": "drop", "question": "How are sentence inputs handled and optimized during the training of the BERT model?"}
+{"id": "beir:p3:2339", "decision": "keep", "question": "How does the ColBERT model perform document retrieval based on its architecture?"}
+{"id": "rag_lewis:p8:1624", "decision": "keep", "question": "How does varying the number of retrieved documents at test time affect the performance of RAG-Sequence and RAG-Token models on open-domain question answering?"}
+{"id": "lost_in_middle:p16:0", "decision": "keep", "question": "How do Llama-2 models of different parameter sizes vary in their performance curves regarding primacy and recency bias?"}
+{"id": "self_rag:p27:0", "decision": "keep", "question": "In SELF RAG evaluation what three responses can be used to judge whether a sentence is supported by evidence or needs retrieval", "edited": true}
+{"id": "realm:p12:0", "decision": "drop", "question": "How does REALM demonstrate adaptation to temporal updates in its knowledge corpus using the example of the Wikipedia page for Excellent Cadaver?"}
+{"id": "self_rag:p1:1075", "decision": "keep", "question": "What is the primary function of reflection tokens in the SELF-RAG framework?"}
+{"id": "bert_rerank:p3:1288", "decision": "drop", "question": "What training duration and data volume were used for the BERT-based models, and how did this affect their performance on the tasks?"}
+{"id": "graphrag:p25:0", "decision": "keep", "question": "What are the two required components of the assessment output when using the Relative Assessment Prompt?"}
+{"id": "graphrag:p12:1381", "decision": "keep", "question": "How does GraphRAG help mitigate downstream risks in sensemaking and decision-making tasks compared to vector RAG?"}
+{"id": "graphrag:p1:0", "decision": "drop", "question": "What is the primary purpose of utilizing retrieval-augmented generation (RAG) with external knowledge sources for large language models?"}
+{"id": "raft:p3:1660", "decision": "keep", "question": "In RAFT what does the domain specific open book setting aim to make the model more robust to", "edited": true}
+{"id": "graphrag:p11:3025", "decision": "keep", "question": "What percentage of pairwise comparisons showed agreement between the aggregated LLM label and the claim-based label for comprehensiveness and diversity?"}
+{"id": "contriever:p17:1131", "decision": "keep", "question": "What specific hyperparameters and algorithms are utilized for the contrastive pre-training of the Contriever model when it is fine-tuned on MS MARCO?"}
+{"id": "crag:p16:0", "decision": "drop", "question": "What is the accuracy of CRAG and Self-CRAG on the PopQA dataset when only the Incorrect action is performed using the LLaMA2-hf-7b model?"}
+{"id": "raft:p10:0", "decision": "keep", "question": "What is the purpose of the training strategy known as RAFT?"}
+{"id": "colbert:p8:556", "decision": "keep", "question": "Which traditional retrieval toolkits and implementations are used as baselines for comparison against the full-retrieval model?"}
+{"id": "graphrag:p26:0", "decision": "keep", "question": "What statistical tests were used to evaluate performance differences between conditions when the data failed to follow a normal distribution?"}
+{"id": "bert_rerank:p1:2530", "decision": "drop", "question": "What are the three main stages in a standard question-answering pipeline?"}
+{"id": "sbert:p6:1604", "decision": "drop", "question": "What are the seven SentEval transfer tasks used for evaluation?"}
+{"id": "query_rewrite_rag:p2:0", "decision": "drop", "question": "How does Vicuna-13B typically function as a reader within a retrieval-augmented large language model framework?"}
+{"id": "sbert:p1:0", "decision": "keep", "question": "Which models established a new benchmark for performance on sentence-pair regression tasks according to the research on Sentence-BERT?"}
+{"id": "realm:p5:3381", "decision": "keep", "question": "In REALM, how is the cold-start problem addressed so the knowledge retriever can learn during training?", "edited": true}
+{"id": "retro:p30:1286", "decision": "keep", "question": "In RETRO, what effects do relative encodings in cross-attention have on the number of training steps and computational efficiency?", "edited": true}
+{"id": "fid:p2:3383", "decision": "keep", "question": "In the FiD paper's cited passage-retrieval approach, which scores are used to scale retrieval and aggregate answers across documents?", "edited": true}
+{"id": "retro:p2:1625", "decision": "keep", "question": "In the RETRO study, what evaluation design is proposed to address test-set leakage in retrieval-enhanced language models?", "edited": true}
+{"id": "rag_lewis:p17:1746", "decision": "keep", "question": "In the original RAG system, how much CPU memory does the compressed Wikipedia document index require?", "edited": true}
+{"id": "rag_lewis:p3:2586", "decision": "keep", "question": "In the original RAG model, which pretrained sequence-to-sequence model is used as the generator, and how many parameters does it have?", "edited": true}
+{"id": "self_rag:p27:0", "decision": "keep", "question": "In SELF-RAG evaluation, what three responses can be used to judge whether a sentence is supported by evidence or needs retrieval?", "edited": true}
+{"id": "raft:p3:1660", "decision": "keep", "question": "In RAFT, what does the domain-specific open-book setting aim to make the model more robust to?", "edited": true}
